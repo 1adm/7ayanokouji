@@ -1,14 +1,18 @@
 {
-  "name": "env-sync-cli",
-  "version": "1.0.0",
-  "description": "Lightweight zero-config CLI to validate and sync .env files",
-  "main": "index.js",
+  "name": "envguard",
+  "version": "1.2.0",
+  "description": "Zero-dependency CLI & library for .env schema validation, syncing, and secret-leak checks",
+  "main": "src/validator.js",
   "bin": {
-    "env-sync": "./index.js"
+    "envguard": "./bin/envguard.js"
   },
   "scripts": {
-    "start": "node index.js"
+    "test": "node --test test/*.test.js",
+    "start": "node bin/envguard.js"
   },
-  "keywords": ["env", "dotenv", "cli", "validator"],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["env", "dotenv", "cli", "validation", "security", "ci-cd"],
   "license": "MIT"
 }
