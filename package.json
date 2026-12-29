@@ -1,0 +1,14 @@
+{
+  "name": "env-sync-cli",
+  "version": "1.0.0",
+  "description": "Lightweight zero-config CLI to validate and sync .env files",
+  "main": "index.js",
+  "bin": {
+    "env-sync": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["env", "dotenv", "cli", "validator"],
+  "license": "MIT"
+}
